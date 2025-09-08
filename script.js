@@ -6,7 +6,7 @@
 // Configuration for Google Forms
 const CONFIG = {
   googleForms: {
-    complete: 'https://docs.google.com/forms/d/e/1FAIpQLSfzqTjfvwtN0Tt2X9Y7Q2wKwpJ_-uLoA7OQabG1S3pWXlM6BA/viewform?usp=dialog' // Replace with your actual Google Form URL
+    complete: 'https://docs.google.com/forms/d/e/1FAIpQLSfKzKn1tBrfovCzxrTnfSUZoXa3iBJrfYUy8kOmMt6rPczqaQ/viewform?usp=dialog' // Replace with your actual Google Form URL
   },
   courseInfo: {
     complete: {
