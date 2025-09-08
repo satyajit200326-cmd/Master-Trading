@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Satyajit | Master Trading - Course for Students</title>
+    <meta name="description" content="Learn trading from scratch with our comprehensive course designed specifically for students. Start your trading journey today!">
+    <!-- External CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header-sticky">
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">
+            <span class="brand-name">Satyajit</span>
+            <span class="brand-tagline">Trading Academy</span>
+          </div>
+          <nav class="nav-desktop">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#course" class="nav-link">Course</a>
+            <a href="#pricing" class="nav-link">Pricing</a>
+            <a href="#contact" class="nav-link">Contact</a>
+          </nav>
+          <button class="btn-primary" onclick="scrollToPricing()">
+            Buy Now
+          </button>
+          <!-- Mobile menu button -->
+          <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="mobile-menu hidden">
+          <a href="#home" class="mobile-nav-link">Home</a>
+          <a href="#course" class="mobile-nav-link">Course</a>
+          <a href="#pricing" class="mobile-nav-link">Pricing</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero-gradient">
+        <div class="container hero-content">
+          <h1 class="hero-title">
+            Master Trading as a <span class="highlight">Student</span>
+          </h1>
+          <p class="hero-subtitle">
+            Learn profitable trading strategies designed specifically for students. Start with small investments and build your financial future!
+          </p>
+          <div class="hero-buttons">
+            <button class="btn-hero-primary" onclick="buyNow('complete')">
+              <i class="fas fa-rocket"></i>Join First Batch - ₹10,000
+            </button>
+            <button class="btn-outline" onclick="scrollToCourse()">
+              <i class="fas fa-play"></i>Watch Preview
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Problem Section -->
+      <section class="section-light">
+        <div class="container">
+          <div class="section-content">
+            <h2 class="section-title">Struggling with Trading as a Student?</h2>
+            <div class="problems-grid">
+              <div class="card">
+                <div class="icon-problem">
+                  <i class="fas fa-dollar-sign"></i>
+                </div>
+                <h3>Limited Budget</h3>
+                <p>Most trading courses are expensive and not designed for student budgets</p>
+              </div>
+              <div class="card">
+                <div class="icon-problem">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <h3>Time Constraints</h3>
+                <p>Balancing studies while learning complex trading strategies</p>
+              </div>
+              <div class="card">
+                <div class="icon-problem">
+                  <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Overwhelming Information</h3>
+                <p>Too much confusing information without clear, step-by-step guidance</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Course Overview -->
+      <section id="course" class="section-white">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">What You'll Learn</h2>
+            <p class="section-subtitle">
+              A comprehensive trading course designed specifically for students with limited time and budget
+            </p>
+          </div>
+          
+          <div class="features-grid">
+            <div class="card">
+              <div class="icon-feature">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <h3>Trading Fundamentals</h3>
+              <p>Learn the basics of trading, market analysis, and risk management tailored for beginners</p>
+            </div>
+            
+            <div class="card">
+              <div class="icon-feature">
+                <i class="fas fa-chart-bar"></i>
+              </div>
+              <h3>Technical Analysis</h3>
+              <p>Master chart patterns, indicators, and technical analysis tools for better trading decisions</p>
+            </div>
+            
+            <div class="card">
+              <div class="icon-feature">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <h3>Risk Management</h3>
+              <p>Protect your student budget with proven risk management strategies</p>
+            </div>
+            
+            <div class="card">
+              <div class="icon-feature">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+              <h3>Mobile Trading</h3>
+              <p>Trade on-the-go between classes using mobile trading platforms</p>
+            </div>
+            
+            <div class="card">
+              <div class="icon-feature">
+                <i class="fas fa-calculator"></i>
+              </div>
+              <h3>Student Budget Strategies</h3>
+              <p>Special strategies for trading with small amounts and growing your account</p>
+            </div>
+            
+            <div class="card">
+              <div class="icon-feature">
+                <i class="fas fa-users"></i>
+              </div>
+              <h3>Community Access</h3>
+              <p>Join our exclusive student trader community for support and networking</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="pricing" class="section-dark">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title text-white">Exclusive First Batch Pricing</h2>
+            <p class="section-subtitle text-light">Limited time offer for the first 50 students only</p>
+          </div>
+          
+          <div class="pricing-grid">
+            <!-- Single Course Plan -->
+            <div class="card card-featured">
+              <div class="badge-exclusive">First Batch</div>
+              <h3 class="plan-name">Complete Trading Course</h3>
+              <div class="price-display">
+                <span class="price">₹10,000</span>
+                <span class="price-period">/one-time</span>
+              </div>
+              <div class="value-highlight">
+                <p class="original-price">Worth ₹25,000</p>
+                <p class="savings">Save ₹15,000 as First Batch Student!</p>
+              </div>
+              <ul class="features-list">
+                <li><i class="fas fa-check"></i><span>15+ Hours of Video Content</span></li>
+                <li><i class="fas fa-check"></i><span>Trading Fundamentals</span></li>
+                <li><i class="fas fa-check"></i><span>Technical Analysis Mastery</span></li>
+                <li><i class="fas fa-check"></i><span>Risk Management Strategies</span></li>
+                <li><i class="fas fa-check"></i><span>Mobile Trading Techniques</span></li>
+                <li><i class="fas fa-check"></i><span>Student Budget Strategies</span></li>
+                <li><i class="fas fa-check"></i><span>Private Student Community</span></li>
+                <li><i class="fas fa-check"></i><span>Monthly Live Q&A Sessions</span></li>
+                <li><i class="fas fa-check"></i><span>Trading Tools & Templates</span></li>
+                <li><i class="fas fa-check"></i><span>Lifetime Access</span></li>
+                <li><i class="fas fa-check"></i><span>Certificate of Completion</span></li>
+              </ul>
+              <button class="btn-featured full-width" onclick="buyNow('complete')">
+                <i class="fas fa-rocket"></i>Join First Batch Now
+              </button>
+              <p class="urgency-text">⚡ Limited to 50 Students Only</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="section-light">
+        <div class="container">
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <div class="faq-container">
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(1)">
+                <span>Do I need a lot of money to start trading?</span>
+                <i class="fas fa-chevron-down" id="faq-icon-1"></i>
+              </button>
+              <div class="faq-answer hidden" id="faq-answer-1">
+                No! This course is designed for students with limited budgets. You can start practicing with as little as $50-100, and we'll teach you how to grow your account safely.
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(2)">
+                <span>How much time do I need to dedicate to learning?</span>
+                <i class="fas fa-chevron-down" id="faq-icon-2"></i>
+              </button>
+              <div class="faq-answer hidden" id="faq-answer-2">
+                The course is designed for busy students. You can complete it in 2-3 weeks spending just 1 hour per day, or go at your own pace with lifetime access.
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(3)">
+                <span>Is this suitable for complete beginners?</span>
+                <i class="fas fa-chevron-down" id="faq-icon-3"></i>
+              </button>
+              <div class="faq-answer hidden" id="faq-answer-3">
+                Absolutely! We start from the very basics and assume no prior trading knowledge. Everything is explained in simple, student-friendly terms.
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(4)">
+                <span>What if I don't like the course?</span>
+                <i class="fas fa-chevron-down" id="faq-icon-4"></i>
+              </button>
+              <div class="faq-answer hidden" id="faq-answer-4">
+                We offer a 30-day money-back guarantee. If you're not satisfied for any reason, we'll refund your purchase completely.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section class="hero-gradient">
+        <div class="container">
+          <div class="cta-content">
+            <h2 class="cta-title">Be Among the First 50 Students!</h2>
+            <p class="cta-subtitle">
+              Join our exclusive first batch and get lifetime access to premium trading education at a special launch price
+            </p>
+            <div class="cta-buttons">
+              <button class="btn-featured" onclick="buyNow('complete')">
+                <i class="fas fa-rocket"></i>Join First Batch - ₹10,000
+              </button>
+              <button class="btn-outline" onclick="scrollToCourse()">
+                <i class="fas fa-info-circle"></i>Learn More
+              </button>
+            </div>
+            <p class="cta-guarantee">30-Day Money-Back Guarantee • First Batch Special Pricing</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3 class="footer-title">Satyajit Trading Academy</h3>
+            <p class="footer-description">Empowering students to master trading and build financial freedom.</p>
+          </div>
+          
+          <div class="footer-section">
+            <h4 class="footer-subtitle">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#home" class="footer-link">Home</a></li>
+              <li><a href="#course" class="footer-link">Course</a></li>
+              <li><a href="#pricing" class="footer-link">Pricing</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-section">
+            <h4 class="footer-subtitle">Contact Info</h4>
+            <div class="contact-info">
+              <p><i class="fas fa-envelope"></i>satyajit200326@gmail.com</p>
+              <p><i class="fas fa-phone"></i>+91 (891) 882-2638</p>
+              <p><i class="fas fa-clock"></i>9AM-6PM IST</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="footer-bottom">
+          <p>&copy; 2025 Satyajit Trading Academy. All rights reserved. | Made for students, by traders.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <!-- 
+      IMPORTANT: Configure your Google Form URL in script.js
+      Replace 'YOUR_GOOGLE_FORM_URL_HERE' with your actual Google Form URL
+      The form should include:
+      1. Student name and contact details
+      2. Course selection (Complete Trading Course - ₹10,000)
+      3. Payment method selection
+      4. QR code scanner for UPI payments
+    -->
+    <script src="script.js"></script>
+  </body>
+</html>
